@@ -1,144 +1,205 @@
-<!DOCTYPE html>
-<html lang="vi"><!-- InstanceBegin template="/Templates/mau-trang.dwt" codeOutsideHTMLIsLocked="false" -->
+<!doctype html>
+<html lang="vi"><!-- InstanceBegin template="/Templates/khung-trang.dwt" codeOutsideHTMLIsLocked="false" -->
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- InstanceBeginEditable name="doctitle" -->
-<title>Mây Bag – Túi xách thời trang, balo, ví da</title>
+<title>Nhím Bag – Túi xách, balo, ví da đẹp giá tốt tại Hà Nội</title>
 <!-- InstanceEndEditable -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-<!-- InstanceBeginEditable name="head" --><!-- InstanceEndEditable -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<link href="css/giao-dien.css" rel="stylesheet">
+<!-- InstanceBeginEditable name="CssRieng" --><!-- InstanceEndEditable -->
 </head>
 <body>
-<div class="topbar"><div class="container">
-  <span>👜 Freeship đơn từ <b>500K</b> · Được kiểm tra hàng trước khi nhận · Đổi mẫu 7 ngày</span>
-  <span class="links"><a href="tim-kiem.html">Tất cả sản phẩm</a><a href="thanh-toan.html">Hướng dẫn mua hàng</a><a href="#">Facebook</a><a href="#">TikTok</a></span>
+<div class="thong-bao"><div class="khung">
+  <p>Nhập mã <b>FREESHIP</b> miễn phí vận chuyển đơn từ 299K – áp dụng toàn quốc</p>
+  <div class="tb-phai"><a href="timkiem.html">Tra cứu sản phẩm</a><a href="thanhtoan.html">Hướng dẫn mua hàng</a><a href="#chanTrang">Hệ thống cửa hàng</a></div>
 </div></div>
-<header class="header"><div class="container">
-  <a href="index.html" class="logo"><img src="images/logo.png" alt="Mây Bag"></a>
-  <form class="search-form" action="tim-kiem.html" method="get">
-    <input type="text" name="q" placeholder="Bạn đang tìm túi gì? VD: túi da, balo, ví nam...">
-    <button type="submit" aria-label="Tìm kiếm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+<header class="dau-trang"><div class="khung">
+  <button class="nut-menu" type="button" aria-label="Mở menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <a class="logo" href="index.html"><img src="img/logo/logo-nhim.png" alt="Nhím Bag" width="210" height="65"></a>
+  <form class="o-tim" action="timkiem.html" method="get" autocomplete="off">
+    <input type="text" name="tu" id="oTim" placeholder="Tìm túi xách, balo, ví da...">
+    <button type="submit" aria-label="Tìm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></button>
+    <div class="goi-y" id="goiY"></div>
   </form>
-  <div class="header-actions">
-    <span class="h-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span class="h-text">Tài khoản</span></span>
-    <span class="h-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9l1.5-5h15L21 9M3 9h18M3 9v11h18V9M9 20v-6h6v6"/></svg><span class="h-text">Cửa hàng</span></span>
-    <span class="h-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><span class="h-text"><b>0988 123 456</b></span></span>
-    <a href="gio-hang.html" class="h-item cart-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 4h2l2.4 11h11L21 7H6.2"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg><span class="cart-count" id="cartCount">0</span><span class="h-text">Giỏ hàng</span></a>
-  </div>
+  <div class="dt-hotline"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>Hotline<b>0912 868 247</b></span></div>
+  <a class="dt-icon tai-khoan" href="#" title="Tài khoản"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></a>
+  <a class="dt-icon nut-gio" href="giohang.html" title="Giỏ hàng"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span id="demGio">0</span></a>
 </div></header>
-<nav class="nav"><div class="container">
-    <ul>
-        <li><a href="tui-xach-tay.html">Túi xách tay</a></li>
-        <li><a href="tui-deo-cheo.html">Túi đeo chéo</a></li>
-        <li><a href="tui-tote.html">Túi tote</a></li>
-        <li><a href="balo.html">Balo thời trang</a></li>
-        <li><a href="vi-clutch.html">Ví & Clutch</a></li>
+<nav class="thanh-menu"><div class="khung">
+  <div class="dm-nut"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg> DANH MỤC SẢN PHẨM
+    <ul class="dm-xo">
+        <li><a href="xach-tay.html"><img src="img/sp/1.jpg" alt="">Túi xách tay</a></li>
+        <li><a href="deo-cheo.html"><img src="img/sp/7.jpg" alt="">Túi đeo chéo</a></li>
+        <li><a href="tote.html"><img src="img/sp/14.jpg" alt="">Túi tote</a></li>
+        <li><a href="balo.html"><img src="img/sp/19.jpg" alt="">Balo</a></li>
+        <li><a href="vi-clutch.html"><img src="img/sp/25.jpg" alt="">Ví & Clutch</a></li>
+    </ul>
+  </div>
+  <ul class="menu-ngang">
+      <li><a href="index.html">Trang chủ</a></li>
+      <li><a href="xach-tay.html">Túi xách tay</a></li>
+      <li><a href="deo-cheo.html">Túi đeo chéo</a></li>
+      <li><a href="tote.html">Túi tote</a></li>
+      <li><a href="balo.html">Balo</a></li>
+      <li><a href="vi-clutch.html">Ví & Clutch</a></li>
+      <li><a href="timkiem.html?loc=giam" class="do">Khuyến mãi</a></li>
   </ul>
-  <a class="hot" href="index.html#flash">🔥 Sale cuối tuần</a>
+  <div class="cam-ket"><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg> Kiểm tra trước khi nhận</span><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 4v6h6"/><path d="M3.5 15a9 9 0 1 0 2.1-9.4L1 10"/></svg> Đổi mẫu 7 ngày</span></div>
 </div></nav>
-
-<!-- InstanceBeginEditable name="noidung" -->
-<div id="page-info" data-page="home"></div>
-<div class="container">
-  <div class="home-top">
-    <div class="slider">
-      <div class="slide"><img src="images/banner-1.jpg" alt="Túi xách tay da vân cá sấu">
-        <div class="cap"><small>Bộ sưu tập Thu – Đông</small><h2>Túi xách tay<br>màu nắng mới về</h2><p>Gam vàng mù tạt, xanh cổ vịt, đỏ mận – nổi bật mà vẫn dễ phối đồ.</p><a href="tui-xach-tay.html" class="btn">Xem bộ sưu tập</a></div></div>
-      <div class="slide"><img src="images/banner-2.jpg" alt="Túi da bò thật">
-        <div class="cap"><small>Xưởng tự may</small><h2>Da bò thật<br>càng dùng càng đẹp</h2><p>Bảo hành đường may 12 tháng, khắc tên miễn phí lên túi và ví.</p><a href="tui-tote.html" class="btn">Chọn túi da</a></div></div>
-      <div class="slide"><img src="images/banner-3.jpg" alt="Túi đeo chéo nhiều màu">
-        <div class="cap"><small>Sale cuối tuần</small><h2>Túi đeo chéo<br>giảm đến 25%</h2><p>Mua 2 túi bất kỳ tặng thêm ví đựng thẻ – số lượng có hạn.</p><a href="#flash" class="btn btn-accent">Săn sale ngay</a></div></div>
-      <div class="dots" id="dots"></div>
+<!-- InstanceBeginEditable name="NoiDungChinh" -->
+<main id="noiDung" data-trang="trangchu">
+  <section class="khung vung-dau">
+    <aside class="dm-doc">
+      <ul id="dsDanhMuc"></ul>
+    </aside>
+    <div class="trinh-chieu" id="trinhChieu">
+      <a class="anh-chieu hien" href="xach-tay.html"><img src="img/banner/slide-1.jpg" alt="Túi xách tay vân cá sấu hàng mới về"></a>
+      <a class="anh-chieu" href="balo.html"><img src="img/banner/slide-2.jpg" alt="Túi da bò thật xưởng Nhím tự may"></a>
+      <a class="anh-chieu" href="deo-cheo.html"><img src="img/banner/slide-3.jpg" alt="Sale cuối tuần giảm đến 25%"></a>
+      <button class="mui-ten trai" type="button" aria-label="Ảnh trước">‹</button>
+      <button class="mui-ten phai" type="button" aria-label="Ảnh sau">›</button>
+      <div class="cham-chieu"></div>
     </div>
-    <div class="side-banners">
-      <a class="side-banner" href="tui-xach-tay.html"><img src="images/side-1.jpg" alt="Túi xách công sở"><span>Túi đi làm <em>từ 459K</em></span></a>
-      <a class="side-banner" href="vi-clutch.html"><img src="images/side-2.jpg" alt="Ví và clutch"><span>Quà tặng <em>Ví &amp; Clutch</em></span></a>
-    </div>
-  </div>
-
-  <div class="perks">
-    <div class="perk"><span class="ic">📦</span><div><b>Kiểm tra rồi mới trả tiền</b>Mở hộp xem túi thoải mái</div></div>
-    <div class="perk"><span class="ic">🚚</span><div><b>Freeship từ 500K</b>Hà Nội nhận trong ngày</div></div>
-    <div class="perk"><span class="ic">↺</span><div><b>Đổi mẫu 7 ngày</b>Không ưng là đổi</div></div>
-    <div class="perk"><span class="ic">🧵</span><div><b>Bảo hành 12 tháng</b>Đường may &amp; khóa kéo</div></div>
-  </div>
-
-  <section class="section">
-    <div class="sec-head"><h2>Mua theo kiểu túi</h2><span class="sec-sub">Chọn nhanh kiểu túi bạn cần</span></div>
-    <div class="cat-row" id="catRow"></div>
-  </section>
-
-  <section class="flash" id="flash">
-    <div class="flash-head"><h2>🔥 Sale cuối tuần</h2>
-      <div class="countdown">Còn <span id="cdH">00</span>:<span id="cdM">00</span>:<span id="cdS">00</span></div>
-      <a href="tim-kiem.html">Xem tất cả ›</a></div>
-    <div class="product-grid" id="flashGrid"></div>
-  </section>
-
-  <section class="section">
-    <div class="sec-head"><h2>Được mua nhiều nhất</h2><a href="tim-kiem.html">Xem tất cả ›</a></div>
-    <div class="product-grid" id="bestGrid"></div>
-  </section>
-
-  <div class="story">
-    <img src="images/sp13.jpg" alt="Túi da Mây Bag">
-    <div>
-      <small>Về Mây Bag</small>
-      <h2>Một tiệm túi nhỏ, làm kỹ từng đường may</h2>
-      <p>Mây Bag bắt đầu từ một góc xưởng nhỏ ở Hoàng Mai năm 2019. Túi da thật do thợ của shop tự cắt, tự may; túi da PU và vải được tuyển chọn từ các xưởng quen. Ảnh trên web là ảnh chụp thật, không qua chỉnh màu quá tay.</p>
-      <ul><li><b>5.000+</b> khách đã mua</li><li><b>4.8★</b> đánh giá trung bình</li><li><b>12 tháng</b> bảo hành</li></ul>
-    </div>
-  </div>
-
-  <section class="section">
-    <div class="sec-head"><h2>Hàng mới về</h2><a href="tim-kiem.html">Xem tất cả ›</a></div>
-    <div class="product-grid" id="newGrid"></div>
-  </section>
-
-  <section class="section">
-    <div class="sec-head"><h2>Khách nói gì về Mây</h2></div>
-    <div class="reviews">
-      <div class="review"><div class="stars">★★★★★</div><p>“Túi da bò đẹp hơn ảnh, mùi da thơm, đường chỉ đều. Shop gói hàng rất cẩn thận.”</p><b>Thu Hà</b><small>Đã mua: Túi xách da bò Boston</small></div>
-      <div class="review"><div class="stars">★★★★★</div><p>“Balo đựng vừa laptop 14 inch, đeo cả ngày không mỏi vai. Sẽ ủng hộ shop tiếp.”</p><b>Minh Quân</b><small>Đã mua: Balo da nắp gập</small></div>
-      <div class="review"><div class="stars">★★★★☆</div><p>“Túi tote canvas dày, giặt máy không bị mất form. Giao hàng hơi chậm 1 ngày nhưng shop báo trước.”</p><b>Lan Anh</b><small>Đã mua: Túi tote canvas</small></div>
+    <div class="bn-phu">
+      <a href="timkiem.html"><img src="img/banner/phu-1.jpg" alt="Freeship đơn từ 499K"></a>
+      <a href="vi-clutch.html"><img src="img/banner/phu-2.jpg" alt="Mua 2 túi tặng ví"></a>
     </div>
   </section>
-</div>
+
+  <section class="khung hop uu-dai">
+    <div class="hop-dau"><h2>Mã giảm giá dành cho bạn</h2></div>
+    <div class="ds-ma" id="dsMa"></div>
+  </section>
+
+  <section class="khung flash" id="flashSale">
+    <div class="flash-dau">
+      <span class="flash-chu">FLASH SALE</span>
+      <div class="dem-nguoc"><span id="dnGio">00</span><i>:</i><span id="dnPhut">00</span><i>:</i><span id="dnGiay">00</span></div>
+      <span class="flash-ghi">Kết thúc trong hôm nay</span>
+      <div class="flash-nut"><button type="button" data-huong="-1">‹</button><button type="button" data-huong="1">›</button></div>
+    </div>
+    <div class="flash-ray" id="flashRay"></div>
+  </section>
+
+  <section class="khung o-km">
+    <a href="xach-tay.html"><img src="img/banner/o-1.jpg" alt="Túi công sở" loading="lazy"></a>
+    <a href="balo.html"><img src="img/banner/o-2.jpg" alt="Balo da đi học" loading="lazy"></a>
+    <a href="vi-clutch.html"><img src="img/banner/o-3.jpg" alt="Clutch đi tiệc" loading="lazy"></a>
+  </section>
+
+  <section class="khung hop khoi-dm" data-dm="xach-tay">
+    <div class="hop-dau">
+      <h2>Túi xách tay</h2>
+      <div class="tab-loc"><button class="on" data-loc="">Tất cả</button><button data-loc="banchay">Bán chạy</button><button data-loc="giam">Đang giảm giá</button></div>
+      <a class="xem-het" href="xach-tay.html">Xem tất cả ›</a>
+    </div>
+    <div class="khoi-than">
+      <a class="bn-doc" href="xach-tay.html"><img src="img/banner/doc-1.jpg" alt="Túi xách tay" loading="lazy"></a>
+      <div class="luoi luoi-3"></div>
+    </div>
+  </section>
+  <section class="khung hop khoi-dm" data-dm="deo-cheo">
+    <div class="hop-dau">
+      <h2>Túi đeo chéo</h2>
+      <div class="tab-loc"><button class="on" data-loc="">Tất cả</button><button data-loc="banchay">Bán chạy</button><button data-loc="giam">Đang giảm giá</button></div>
+      <a class="xem-het" href="deo-cheo.html">Xem tất cả ›</a>
+    </div>
+    <div class="khoi-than">
+      <a class="bn-doc" href="deo-cheo.html"><img src="img/banner/doc-2.jpg" alt="Túi đeo chéo" loading="lazy"></a>
+      <div class="luoi luoi-3"></div>
+    </div>
+  </section>
+  <section class="khung hop khoi-dm" data-dm="tote">
+    <div class="hop-dau">
+      <h2>Túi tote</h2>
+      <div class="tab-loc"><button class="on" data-loc="">Tất cả</button><button data-loc="banchay">Bán chạy</button><button data-loc="giam">Đang giảm giá</button></div>
+      <a class="xem-het" href="tote.html">Xem tất cả ›</a>
+    </div>
+    <div class="khoi-than">
+      <a class="bn-doc" href="tote.html"><img src="img/banner/doc-3.jpg" alt="Túi tote" loading="lazy"></a>
+      <div class="luoi luoi-3"></div>
+    </div>
+  </section>
+  <section class="khung hop khoi-dm" data-dm="balo">
+    <div class="hop-dau">
+      <h2>Balo</h2>
+      <div class="tab-loc"><button class="on" data-loc="">Tất cả</button><button data-loc="banchay">Bán chạy</button><button data-loc="giam">Đang giảm giá</button></div>
+      <a class="xem-het" href="balo.html">Xem tất cả ›</a>
+    </div>
+    <div class="khoi-than">
+      <a class="bn-doc" href="balo.html"><img src="img/banner/doc-4.jpg" alt="Balo" loading="lazy"></a>
+      <div class="luoi luoi-3"></div>
+    </div>
+  </section>
+  <section class="khung hop khoi-dm" data-dm="vi">
+    <div class="hop-dau">
+      <h2>Ví & Clutch</h2>
+      <div class="tab-loc"><button class="on" data-loc="">Tất cả</button><button data-loc="banchay">Bán chạy</button><button data-loc="giam">Đang giảm giá</button></div>
+      <a class="xem-het" href="vi-clutch.html">Xem tất cả ›</a>
+    </div>
+    <div class="khoi-than">
+      <a class="bn-doc" href="vi-clutch.html"><img src="img/banner/doc-5.jpg" alt="Ví & Clutch" loading="lazy"></a>
+      <div class="luoi luoi-3"></div>
+    </div>
+  </section>
+
+  <section class="khung hop noi-bat" id="spNoiBat"></section>
+</main>
 <!-- InstanceEndEditable -->
-
-<footer class="footer">
-  <div class="container footer-grid">
+<footer class="chan-trang" id="chanTrang">
+  <div class="khung chan-cot">
     <div>
-      <img class="logo-dark" src="images/logo-white.png" alt="Mây Bag">
-      <p>Tiệm túi nhỏ ở Hà Nội – túi xách, balo, ví da do xưởng tự may và tuyển chọn. Chụp ảnh thật, bán giá thật.</p>
-      <p>📍 Số 96 Định Công, Hoàng Mai, Hà Nội</p>
-      <p>📞 0988 123 456 &nbsp; ✉ hello@maybag.vn</p>
+      <img src="img/logo/logo-nhim-trang.png" alt="Nhím Bag" width="200" height="62">
+      <p>Shop túi xách, balo, ví da ở Hà Nội. Bán online từ 2019, hàng có sẵn tại shop, chụp ảnh thật.</p>
+      <p><b>CS1:</b> 96 Định Công, Hoàng Mai, Hà Nội</p>
+      <p><b>CS2:</b> 25 Chùa Bộc, Đống Đa, Hà Nội</p>
+      <p><b>Hotline:</b> 0912 868 247 (8h – 22h)</p>
     </div>
-    <div><h4>Danh mục</h4><ul>
-          <li><a href="tui-xach-tay.html">Túi xách tay</a></li>
-          <li><a href="tui-deo-cheo.html">Túi đeo chéo</a></li>
-          <li><a href="tui-tote.html">Túi tote</a></li>
-          <li><a href="balo.html">Balo thời trang</a></li>
-          <li><a href="vi-clutch.html">Ví & Clutch</a></li>
-    </ul></div>
     <div><h4>Hỗ trợ khách hàng</h4><ul>
-      <li><a href="tim-kiem.html">Tìm kiếm sản phẩm</a></li>
-      <li><a href="gio-hang.html">Giỏ hàng</a></li>
-      <li><a href="thanh-toan.html">Hướng dẫn đặt hàng</a></li>
-      <li>Đổi trả trong 7 ngày</li>
-      <li>Bảo hành 12 tháng</li>
+        <li><a href="thanhtoan.html">Hướng dẫn đặt hàng</a></li>
+        <li><a href="giohang.html">Giỏ hàng của bạn</a></li>
+        <li><a href="#">Chính sách đổi trả</a></li>
+        <li><a href="#">Chính sách bảo hành</a></li>
+        <li><a href="#">Chính sách vận chuyển</a></li>
     </ul></div>
-    <div><h4>Phương thức thanh toán</h4>
-      <div class="pay-icons"><span>COD</span><span>VISA</span><span>MasterCard</span><span>MoMo</span><span>ZaloPay</span><span>ATM</span></div>
-      <h4 style="margin-top:16px">Giờ mở cửa</h4><p>8:00 – 22:00 tất cả các ngày</p>
+    <div><h4>Danh mục</h4><ul>
+        <li><a href="xach-tay.html">Túi xách tay</a></li>
+        <li><a href="deo-cheo.html">Túi đeo chéo</a></li>
+        <li><a href="tote.html">Túi tote</a></li>
+        <li><a href="balo.html">Balo</a></li>
+        <li><a href="vi-clutch.html">Ví & Clutch</a></li>
+    </ul></div>
+    <div><h4>Nhận tin khuyến mãi</h4>
+      <p>Để lại email, Nhím gửi mã giảm giá mỗi tháng.</p>
+      <form class="dang-ky" onsubmit="return false"><input type="email" placeholder="Email của bạn"><button type="submit">Gửi</button></form>
+      <div class="mxh"><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">Shopee</a></div>
+      <div class="tt"><span>COD</span><span>VISA</span><span>MoMo</span><span>VNPay</span><span>Chuyển khoản</span></div>
     </div>
   </div>
-  <div class="copyright">© 2026 Mây Bag · Bài tập lớn môn Thiết kế và triển khai website (TMĐT-EC21) · Đề số 2304</div>
+  <div class="ban-quyen">© 2026 Nhím Bag · Website bài tập lớn môn Thiết kế và triển khai website TMĐT-EC21 · Đề 2304</div>
 </footer>
-<script src="js/data.js"></script>
-<script src="js/main.js"></script>
+<div class="nut-noi">
+  <a class="zalo" href="#" title="Chat Zalo">Zalo</a>
+  <a class="goi" href="tel:0912868247" title="Gọi ngay"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+  <button class="len-dau" type="button" title="Lên đầu trang">▲</button>
+</div>
+<div class="menu-dd"><div class="menu-dd-nen"></div><div class="menu-dd-than">
+  <b>Danh mục</b>
+  <ul>
+      <li><a href="index.html">Trang chủ</a></li>
+      <li><a href="xach-tay.html">Túi xách tay</a></li>
+      <li><a href="deo-cheo.html">Túi đeo chéo</a></li>
+      <li><a href="tote.html">Túi tote</a></li>
+      <li><a href="balo.html">Balo</a></li>
+      <li><a href="vi-clutch.html">Ví & Clutch</a></li>
+      <li><a href="giohang.html">Giỏ hàng</a></li>
+  </ul>
+</div></div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/du-lieu.js"></script>
+<script src="js/ung-dung.js"></script>
 </body>
 <!-- InstanceEnd --></html>
