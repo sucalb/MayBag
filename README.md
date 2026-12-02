@@ -1,4 +1,4 @@
-# TÚI NHÀ CAM – Website bán túi xách thời trang
+# TIỆM NHÀ HAALYY – Website bán túi xách thời trang
 
 BTL môn Thiết kế và triển khai website (TMĐT-EC21) – **Đề 2304: Thiết kế website kinh doanh túi xách thời trang**
 
@@ -26,7 +26,7 @@ BTL môn Thiết kế và triển khai website (TMĐT-EC21) – **Đề 2304: Th
 - **Tìm kiếm:** gợi ý ngay khi gõ, tìm không dấu (`vi da`, `balo`), sắp xếp kết quả.
 - **Danh mục:** lọc theo khoảng giá, theo màu, sắp xếp.
 - **Chi tiết:** chọn màu, số lượng, phóng to ảnh khi rê chuột, tab Mô tả / Thông số / Đánh giá, sản phẩm tương tự, sản phẩm đã xem.
-- **Giỏ hàng:** sửa số lượng, xóa, thanh tiến độ freeship, mã giảm giá (CAM25, FREESHIP, CAM50, CAM10).
+- **Giỏ hàng:** sửa số lượng, xóa, thanh tiến độ freeship, mã giảm giá (HAALYY25, FREESHIP, HAALYY50, HAALYY10).
 - **Thanh toán:** kiểm tra từng ô nhập, chọn hình thức giao và thanh toán, tạo mã đơn hàng.
 
 ## Thư mục

@@ -1,4 +1,4 @@
-/* ================== TÚI NHÀ CAM – XỬ LÝ CHÍNH (jQuery) ==================
+/* ================== TIỆM NHÀ HAALYY – XỬ LÝ CHÍNH (jQuery) ==================
    - Giỏ hàng, mã giảm giá, sản phẩm vừa xem: lưu bằng localStorage
    - Mỗi trang có <main id="noiDung" data-trang="..."> để biết đang ở trang nào
    ===================================================================== */
@@ -27,7 +27,7 @@ function baoNhanh(html) {
 }
 
 // ---------- Giỏ hàng ----------
-const GIO = "tuinhacam_giohang";
+const GIO = "haalyy_giohang";
 const layGio = () => kho.doc(GIO, []);
 function luuGio(g) { kho.ghi(GIO, g); capNhatSoGio(); }
 function capNhatSoGio() {
@@ -48,7 +48,7 @@ const anh = sp => `img/sp/${sp.id}.jpg`;
 function tinhTien(g = layGio(), phiGiao = 30000) {
   let tam = 0;
   g.forEach(d => { const s = timSP(d.id); if (s) tam += s.gia * d.sl; });
-  const maDung = kho.doc("tuinhacam_ma", "");
+  const maDung = kho.doc("haalyy_ma", "");
   let giam = 0, ship = tam === 0 ? 0 : (tam >= 499000 ? 0 : phiGiao), loiMa = "";
   const m = MA_GIAM[maDung];
   if (m) {
@@ -115,7 +115,7 @@ function khoiTaoChung() {
   // Nút lên đầu trang
   $(window).on("scroll", () => $(".len-dau").toggle(window.scrollY > 500));
   $(".len-dau").on("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
-  $(".dang-ky").on("submit", function () { baoNhanh("Cảm ơn bạn! Nhà Cam sẽ gửi mã giảm giá qua email."); this.reset(); });
+  $(".dang-ky").on("submit", function () { baoNhanh("Cảm ơn bạn! Haalyy sẽ gửi mã giảm giá qua email."); this.reset(); });
 }
 
 // ---------- TRANG CHỦ ----------
@@ -210,7 +210,7 @@ function trangDanhMuc() {
 // ---------- TRANG CHI TIẾT SẢN PHẨM ----------
 function trangSanPham() {
   const s = timSP(thamSo("id")) || SAN_PHAM[0], dm = timDM(s.dm), g = phanTramGiam(s);
-  document.title = s.ten + " – Túi Nhà Cam";
+  document.title = s.ten + " – Tiệm nhà Haalyy";
   $("#duongDan").html(`<li><a href="index.html">Trang chủ</a></li><li><a href="${dm.trang}">${dm.ten}</a></li><li>${s.ten}</li>`);
   const svg = d => `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
   $("#ctSanPham").html(`
@@ -230,7 +230,7 @@ function trangSanPham() {
       </div>
       <p class="ct-goi">Gọi đặt mua: <b>0912 868 247</b> (8h – 22h, cả thứ 7 & CN)</p>
     </div>
-    <div class="ct-phai"><h4>Nhà Cam cam kết</h4><ul>
+    <div class="ct-phai"><h4>Haalyy cam kết</h4><ul>
       <li>${svg('<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>')}Ảnh chụp thật – hàng có sẵn tại shop</li>
       <li>${svg('<rect x="1" y="3" width="15" height="13"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>')}Freeship đơn từ 499K, Hà Nội giao trong ngày</li>
       <li>${svg('<path d="M1 4v6h6"/><path d="M3.5 15a9 9 0 1 0 2.1-9.4L1 10"/>')}Đổi mẫu, đổi màu trong 7 ngày</li>
@@ -270,10 +270,10 @@ function trangSanPham() {
 
   veLuoi($("#spCungLoai"), SAN_PHAM.filter(x => x.dm === s.dm && x.id !== s.id).slice(0, 5));
   // Sản phẩm vừa xem
-  let vx = kho.doc("tuinhacam_vuaxem", []).filter(id => id !== s.id);
+  let vx = kho.doc("haalyy_vuaxem", []).filter(id => id !== s.id);
   const ds = vx.map(timSP).filter(Boolean).slice(0, 5);
   if (ds.length) veLuoi($("#spVuaXem"), ds); else $("#khoiVuaXem").hide();
-  kho.ghi("tuinhacam_vuaxem", [s.id, ...vx].slice(0, 10));
+  kho.ghi("haalyy_vuaxem", [s.id, ...vx].slice(0, 10));
 }
 
 // ---------- TRANG TÌM KIẾM ----------
@@ -318,7 +318,7 @@ function trangGioHang() {
     </div>
     <div class="hop tom-tat">
       <h3>Mã giảm giá</h3>
-      <div class="nhap-ma"><input id="oMa" placeholder="Nhập mã" value="${kho.doc("tuinhacam_ma", "")}"><button id="apMa">Áp dụng</button></div>
+      <div class="nhap-ma"><input id="oMa" placeholder="Nhập mã" value="${kho.doc("haalyy_ma", "")}"><button id="apMa">Áp dụng</button></div>
       <div class="goi-y-ma">${Object.keys(MA_GIAM).map(m => `<button data-goiy="${m}">${m}</button>`).join("")}</div>
       <div class="thong-diep ${t.loiMa ? "sai" : "ok"}">${t.loiMa || (t.maDung ? "✓ Đã áp dụng mã " + t.maDung + ": " + MA_GIAM[t.maDung].moTa : "")}</div>
       <div class="dong-tien"><span>Tạm tính (${g.reduce((a, d) => a + d.sl, 0)} sản phẩm)</span><span>${tien(t.tam)}</span></div>
@@ -341,7 +341,7 @@ function ganSuKienGio() {
     .on("click", "#apMa", function () {
       const ma = $("#oMa").val().trim().toUpperCase();
       if (ma && !MA_GIAM[ma]) { $(".thong-diep").attr("class", "thong-diep sai").text("Mã giảm giá không đúng hoặc đã hết hạn"); return; }
-      kho.ghi("tuinhacam_ma", ma); trangGioHang();
+      kho.ghi("haalyy_ma", ma); trangGioHang();
     });
 }
 
@@ -384,10 +384,10 @@ function trangThanhToan() {
     if (!hopLe) { $("html,body").animate({ scrollTop: $(".o-nhap.sai").first().offset().top - 120 }, 300); return; }
     const t = veTong(), d = new Date();
     const maDon = "NC" + String(d.getDate()).padStart(2, "0") + String(d.getMonth() + 1).padStart(2, "0") + String(Date.now()).slice(-4);
-    luuGio([]); kho.ghi("tuinhacam_ma", "");
+    luuGio([]); kho.ghi("haalyy_ma", "");
     $("#buocTT .cac-buoc li").attr("class", "xong").last().attr("class", "dang");
     $("#khungTT").html(`<div class="hop xong-don"><div class="dau-tich">✓</div><h2>ĐẶT HÀNG THÀNH CÔNG</h2>
-      <p>Cảm ơn <b>${$("<i>").text($("#hoTen").val()).html()}</b>! Nhà Cam sẽ gọi xác nhận đơn trong vòng 30 phút.</p>
+      <p>Cảm ơn <b>${$("<i>").text($("#hoTen").val()).html()}</b>! Haalyy sẽ gọi xác nhận đơn trong vòng 30 phút.</p>
       <table><tr><td>Mã đơn hàng</td><td><b style="color:#d6334a">${maDon}</b></td></tr>
       <tr><td>Người nhận</td><td>${$("<i>").text($("#hoTen").val() + " – " + $("#sdt").val()).html()}</td></tr>
       <tr><td>Giao đến</td><td>${$("<i>").text([$("#diaChi").val(), $("#quan").val(), $("#tinh").val()].join(", ")).html()}</td></tr>
